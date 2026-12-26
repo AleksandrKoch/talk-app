@@ -12,7 +12,7 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="app.css?v=b0bf103">
+  <link rel="stylesheet" href="app.css?v=cab67dc">
 </head>
 <body>
   <header>
@@ -24,7 +24,7 @@
   <script>
     /* publish.sh puts the version here and into sw.js, which keeps the whole app on the device. A newer version is loaded in the
        background and begins only when nothing was touched for half a minute, never while someone is talking with the board. */
-    const VERSION = 'b0bf103';
+    const VERSION = 'cab67dc';
     let lastTouch = 0, kept = null, fresh = false;
     const quiet = () => Date.now() - lastTouch > 30000;
     function showKept() { document.documentElement.classList.toggle('kept', !!kept?.active); }
@@ -48,7 +48,7 @@
     update(); setInterval(update, 300000);
     for (const [on, t] of [[document, 'visibilitychange'], [window, 'online']]) on.addEventListener(t, update);
   </script>
-  <script src="cards.js?v=b0bf103"></script>
-  <script src="app.js?v=b0bf103"></script>
+  <script src="cards.js?v=cab67dc"></script>
+  <script src="app.js?v=cab67dc"></script>
 </body>
 </html>
