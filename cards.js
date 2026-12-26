@@ -27,7 +27,7 @@ const EYES = {
 };
 const CUT = {
   boy: c => shape('M-31 0C-38-44 38-44 31 0C25-14 14-17 4-15C-8-13-22-14-31 0z', c),
-  dad: c => shape('M-31-4C-34-40 34-40 31-4C27-17 12-20 0-20S-27-17-31-4z', c) + shape('M-29 8C-28 40 28 40 29 8C22 14 18 6 0 7S-22 14-29 8z', c),
+  dad: c => line('M-17-9Q-11-13-6-10M6-10Q11-13 17-9', c, 4) + line('M8-23Q15-20 19-14', '#fff', 4),      // bald, no beard
   mom: c => shape('M-31 2C-36-42 36-42 31 2C26-12 12-20 0-24C-10-16-24-12-31 2z', c),
 };
 const head = (x, y, s = 1, { eyes = 'open', mouth = 'smile', cut = 'boy', hair = HAIR } = {}) => at(x, y, s,
